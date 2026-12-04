@@ -23,7 +23,7 @@
     --primary: #000000;
     --secondary: #132b22;
     --tertiary: #816085;
-    --hue: 0deg;
+    --hue: 140deg;
     --ink: #66c563;
 }
 
@@ -31,6 +31,6 @@
     --primary: #000000;
     --secondary: #4341a0;
     --tertiary: #b86d30;
-    --hue: 100deg;
-    --ink: #ffffff;
+    --hue: 250deg;
+    --ink: #4341a0;
 }
