@@ -29,8 +29,18 @@
 
 .theme-school {
     --primary: #000000;
-    --secondary: #4341a0;
+    --secondary: #282749;
     --tertiary: #b86d30;
     --hue: 250deg;
-    --ink: #4341a0;
+    --ink: #6b69c7;
+}
+
+h1 {
+  font-size: 5rem;
+  pointer-events: none;
+}
+
+p {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
 }

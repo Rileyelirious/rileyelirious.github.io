@@ -18,7 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <NavButton name="portfolio" route="/portfolio"/>
         <NavButton name="games" route="/games"/>
       </Navigation>
-      <Panel className="w-2/3 min-h-150 mb-30 text-xl" padding={5} as="div">
+      <Panel className="w-3/4 min-h-150 mb-30 text-xl" padding={5} as="div">
         {children}
       </Panel>
       <Footer/>

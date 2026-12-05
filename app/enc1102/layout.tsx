@@ -13,9 +13,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <Section theme="theme-school">
       <Background/>
       <Navigation>
+        <NavButton name="<- to main site" route="/"/>
         <NavButton name="home" route="/enc1102"/>
+        <NavButton name="generating inquiry" route="/enc1102/generating-inquiry"/>
+        <NavButton name="multiple ways of writing" route="/enc1102/multiple-ways-of-writing"/>
+        <NavButton name="information literacy" route="/enc1102/information-literacy"/>
+        <NavButton name="research genre production" route="/enc1102/research-genre-production"/>
+        <NavButton name="contributing knowledge" route="/enc1102/contributing-knowledge"/>
+        <NavButton name="revision" route="/enc1102"/>
       </Navigation>
-      <Panel className="w-2/3 min-h-lvh mb-30 text-xl" padding={5} as="div">
+      <Panel className="w-3/4 min-h-lvh mb-30 text-xl" padding={5} as="div">
         {children}
       </Panel>
       <Footer/>
