@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+    --opacity: 80%;
+}
+
+@font-face {
+  font-family: "Cairopixel";
+  src: url("@/public/Cairopixel.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+  --color-ink: var(--ink);
+}
+
+.theme-main {
+    --primary: #000000;
+    --secondary: #132b22;
+    --tertiary: #816085;
+    --hue: 140deg;
+    --ink: #66c563;
+}
+
+.theme-school {
+    --primary: #000000;
+    --secondary: #282749;
+    --tertiary: #b86d30;
+    --hue: 250deg;
+    --ink: #6b69c7;
+}
+
+h1 {
+  font-size: 5rem;
+  pointer-events: none;
+}
+
+p {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}

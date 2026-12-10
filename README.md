@@ -1,5 +1,9 @@
 # rileyelirious.github.io
-A repository to host my personal website on GitHub Pages.
+A repository to host my personal website on GitHub pages.
 
-### Technologies Used:
-- HTML5 / CSS
+### Technologies Used
+- Next.js
+- Typescript / JSX
+- React
+- Tailwind
+- GitHub Pages
