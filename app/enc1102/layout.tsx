@@ -20,7 +20,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <NavButton name="information literacy" route="/enc1102/information-literacy"/>
         <NavButton name="research genre production" route="/enc1102/research-genre-production"/>
         <NavButton name="contributing knowledge" route="/enc1102/contributing-knowledge"/>
-        <NavButton name="revision" route="/enc1102"/>
+        <NavButton name="revision" route="/enc1102/revision"/>
+        <NavButton name="writing group" route="/enc1102/writing-group"/>
       </Navigation>
       <Panel className="w-3/4 min-h-lvh mb-30 text-xl" padding={5} as="div">
         {children}

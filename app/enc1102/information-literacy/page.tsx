@@ -29,7 +29,10 @@ export default function Enc1102_Information_Literacy() {
                 <Separator/>
                 <PdfViewer source="/documents/enc1102/ResearchProposal-Project1B.pdf"/>
                 <Separator/>
-                <p>DO BLURB OR CHANGE</p>
+                <p>The research proposal of Project 1B isn't very connected to this outcome, but I thought it would be a helpful addition regardless.</p>
+                <p>For this assignment, I proposed my first research question and some details on how I will complete that research in the future and why this research is important to begin with.</p>
+                <p>This assignment relates to the outcome by talking on how I will gather my data and how I will act on the relevance, credibility, and ethics of the sources I look at.</p>
+                <p>Additionally, I also look at how these sources will help me analyze each other, which helps in showing the understanding and fulfillment of the criteria.</p>
             </Panel>
         </div>
     );

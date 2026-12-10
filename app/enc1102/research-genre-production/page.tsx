@@ -22,6 +22,19 @@ export default function Enc1102_RGP() {
                 <p>By focusing the research in on the niche, I made a choice that works into this genre. It also creates constraints that I work around, like previous research.</p>
                 <p>I addressed this constraint in the literature review portion, where I go over previous research done in the field of study and what should be known before entering the niche of research that will be covered.</p>
             </Panel>
+            <Separator/>
+            <Panel padding={10}>
+                <b>// artifact 2 -- Project 2: Draft 2</b>
+                <Separator/>
+                <PdfViewer source="/documents/enc1102/Project2-Draft2.pdf"/>
+                <Separator/>
+                <p>Draft 2 of Project 2 was a bit more directly connected to this learning outcome than the other drafts, mainly because it leaned into the research aspect of the research paper.</p>
+                <p>Draft 2 included the first draft of my results and analysis sections for Project 2.</p>
+                <p>Doing these sections wasn't too hard, but the collection and coding of data was a bit more laborious.</p>
+                <p>Even so, that coding allowed me to use my results section to display my hard work in a beautiful categorized table.</p>
+                <p>In addition to this, it made the summary of results easier and it made my analysis more clear and concise.</p>
+                <p>Looping back to the outcome, I have demonstrated my abilities to navigate choices and constraints within the research genre by carefully selecting how I present my data and using that constraint to produce meaningful summarization and analysis of what is presented.</p>
+            </Panel>
         </div>
     );
 }

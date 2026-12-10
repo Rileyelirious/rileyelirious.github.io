@@ -16,15 +16,28 @@ export default function Enc1102_Home() {
             </Panel>
             <Separator/>
             <Panel className="w-full text-left" padding={10}>
-                <b>// class reflection</b>
+                <b>// summary</b>
                 <Separator/>
-                <p>This isn't technically required for the course, but I thought it would be fun to make an overall class reflection, and maybe I can continue this tradition into future writing classes.</p>
-                <p>This was a great class for my first semester, and the people were great too. The professor was also great (shoutout Dr B.) and the work wasn't too bad.</p>
-                <p>The reading we had to do was challenging, but it was also pretty neat. It gave me a better understanding of rhetoric and what it really means.</p>
-                <p>The main assignment was Project 2, which was a research paper that required us to look at Reddit communities to research a topic.</p>
-                <p>It was a really interesting assignment, and it taught us how to code data, which is also a pretty neat tactic for handling datasets.</p>
-                <p>Even though I don't really care for research, everything went great, and the class overall went very smoothly.</p>
-                <p>The only thing left is this ePortfolio!</p>
+                <p>In this class, we had six student learning outcomes to follow:</p>
+                <ul className="list-[square] pl-5">
+                    <li>Contributing Knowledge</li>
+                    <li>Generating Inquiry</li>
+                    <li>Information Literacy</li>
+                    <li>Multiple Ways Of Writing</li>
+                    <li>Research Genre Production</li>
+                    <li>Revision</li>
+                </ul>
+                <p>Throughout the semester, we had multiple activities that reinforced and met these learning outcomes.</p>
+                <p>This was done through small writing activities, peer reviews, large assignments, personal journals, and QQCs.</p>
+                <p>Our big assignment, Project 2, was worked on throughout the semester. Project 1 assignments were just build-ups to Project 2, being Project 2's research proposal and prototype annotated bibliography</p>
+                <p>Project 2 hits every learning outcome, and along with the many other assignments done this semester, the learning outcomes have been sufficiently understood and met.</p>
+                <p>Project 2 was a big research paper that focuses on the perspectives and beliefs of online communities, and mine as a CS student was centered around open-source software.</p>
+                <p>This assignment helped me greatly with writing research papers, and I definitely think it and the class at large has improved my skill as a writer.</p>
+                <p>My perspective hasn't changed much on writing, but I feel like it has helped me open the door a little to using research and sources better.</p>
+                <p>This ePortfolio serves to show all of my reflections on how these outcomes were understood and met, including this reflection/summary of the class.</p>
+                <p>For reflections on how my work has changed over my drafts and how peer reviews and feedback have helped me, the revision tab covers all of that.</p>
+                <p>Overall, I feel like it was a great class, and the assignments were very fair and always directly contributed to at least one of the student learning outcomes set in the syllabus.</p>
+                <p>The professor was amazing, and I made some cool friends in the class as well. For UCF students, I'd heavily recommend Dr. Bergholtz for ENC1102.</p>
             </Panel>
         </div>
     );
