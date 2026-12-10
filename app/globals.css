@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 :root {
-    --opacity: 80%;
+  --opacity: 80%;
 }
 
 @font-face {
   font-family: "Cairopixel";
-  src: url("@/public/Cairopixel.otf") format("opentype");
+  src: url("/Cairopixel.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -35,12 +35,14 @@
     --ink: #6b69c7;
 }
 
-h1 {
-  font-size: 5rem;
-  pointer-events: none;
-}
+@layer base {
+  h1 {
+    font-size: 5rem;
+    pointer-events: none;
+  }
 
-p {
-  margin-top: 1rem;
-  margin-bottom: 1rem;
+  p {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
 }
